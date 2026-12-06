@@ -1,0 +1,22 @@
+# DehostOne v1.0 运行依赖
+# 安装：python3 -m pip install -r requirements.txt
+# GPU 用户请按 https://pytorch.org 安装对应 CUDA 版本的 torch
+#
+# 实测通过的组合（2026-11-30）：
+#   CPU : torch 2.15.0 / transformers 5.24.1 / numpy 2.5.5 / pandas 3.1.1 / pyarrow 26.0.1
+#   GPU : torch 2.8.0+cu128 / CUDA 12.8 / RTX 4090 / 同上其余版本
+# 注意版本配对：transformers 5.x 要求 torch>=2.6。
+# 若你的机器是更老的 torch（如镜像自带的 2.1），上面的 pip 会装出"能装但不兼容"的组合，
+# 运行时报 BertForMaskedLM requires the PyTorch library（与模型文件无关）。两种情况二选一：
+#   A) pip install -U torch
+#   B) pip install "transformers==4.44.2"   # 适用于 torch<2.6 的老环境（实测可用）
+torch>=2.0.0
+transformers>=4.30.0,<6.0
+numpy>=1.24.0
+pandas>=2.0.0
+pyarrow>=12.0.0
+# BBERT 的导入依赖（缺任一都会在启动时失败）
+biopython>=1.80
+huggingface_hub>=0.20
+psutil>=5.9
+nvidia-ml-py>=12.0

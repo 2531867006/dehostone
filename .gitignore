@@ -1,0 +1,24 @@
+# --- Python ---
+__pycache__/
+*.pyc
+
+# --- 数据（绝不入库）---
+data/
+*.fq
+*.fq.gz
+*.fastq
+*.fastq.gz
+*.tsv.gz
+*.sam
+*.bam
+scores.tsv
+
+# --- 运行产物 ---
+_work/
+results/
+example_out/
+*.log
+
+# --- 本仓库自带的小示例数据：显式放行 ---
+!example_R1.fastq.gz
+!example_R2.fastq.gz

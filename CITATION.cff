@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, and please also cite BBERT (see references)."
+title: "DehostOne: reference-free host-read depletion from a short-read DNA language model"
+abstract: >-
+  DehostOne removes non-bacterial (host-dominated) read pairs from short-read animal
+  metagenomes without a host reference genome. It wraps the BBERT bacterial/non-bacterial
+  classifier with mate-score averaging, threshold filtering and an applicability check, and
+  reports whether a result falls inside or outside the validated range.
+authors:
+  - family-names: "郑"
+    given-names: "修扬"
+version: 1.1.0
+date-released: 2026-12-06
+license: MIT
+repository-code: "https://github.com/<USER>/<REPO>"
+keywords:
+  - host depletion
+  - metagenomics
+  - reference-free
+  - DNA language model
+  - BBERT
+references:
+  - type: article
+    title: "Fast and accurate taxonomic domain assignment of short metagenomic reads using BBERT"
+    journal: "Nucleic Acids Research"
+    year: 2026
+    volume: 54
+    issue: 19
+    doi: "10.1093/nar/gkag1002"
+    notes: "BBERT is used unmodified and is not part of this work; users should cite it alongside DehostOne."
