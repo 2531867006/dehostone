@@ -149,7 +149,7 @@ MIT — see `LICENSE` (Copyright (c) 2026 郑修扬). BBERT's own MIT licence is
 
 ## Citation
 
-Cite this repository (see `CITATION.cff`) **and** BBERT:
+The complete release bundle is archived at **doi:10.6084/m9.figshare.35234149**; the code lives at https://github.com/2531867006/dehostone. Cite this repository (see `CITATION.cff`), the archived bundle if you used it, **and** BBERT:
 
 ```
 Alekhin D, Alon M, Sidi T, Mazeh SP, Carmi G, Finkel OM, Erez A. Fast and accurate taxonomic

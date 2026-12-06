@@ -12,7 +12,11 @@ authors:
 version: 1.1.0
 date-released: 2026-12-06
 license: MIT
-repository-code: "https://github.com/<USER>/<REPO>"
+repository-code: "https://github.com/2531867006/dehostone"
+identifiers:
+  - type: doi
+    value: 10.6084/m9.figshare.35234149
+    description: "Archived release bundle (code, BBERT weights, synthetic example, SHA-256 manifest)"
 keywords:
   - host depletion
   - metagenomics
